@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: #020617;
+  color: #e2e8f0;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Animated dashes for edges in the Resource Allocation Graph */
+@keyframes flow {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+.flow-edge {
+  stroke-dasharray: 7 7;
+  animation: flow 0.9s linear infinite;
+}
+
+/* Pop-in for newly placed chips / frames */
+@keyframes pop {
+  0% {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.pop-in {
+  animation: pop 0.35s ease-out;
+}
+
+/* Soft glow pulse for the active CPU / running element */
+@keyframes glow {
+  0%,
+  100% {
+    box-shadow: 0 0 10px rgba(34, 211, 238, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 28px rgba(34, 211, 238, 0.7);
+  }
+}
+.glow {
+  animation: glow 1.4s ease-in-out infinite;
+}
+
+/* Thin, styled scrollbars */
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 999px;
+}

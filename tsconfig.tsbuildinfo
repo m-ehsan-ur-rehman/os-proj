@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/Analytics.tsx","./src/components/CpuScheduling.tsx","./src/components/Deadlock.tsx","./src/components/Gantt.tsx","./src/components/Memory.tsx","./src/components/ui.tsx","./src/lib/deadlock.ts","./src/lib/paging.ts","./src/lib/scheduler.ts","./src/utils/cn.ts","./vite.config.ts"],"version":"5.9.3"}
